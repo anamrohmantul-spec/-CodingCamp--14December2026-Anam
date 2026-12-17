@@ -1,0 +1,692 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1. Create `index.html` at the workspace root with the HTML5 boilerplate, `<link>` to `css/style.css`, and `<script src=\"js/app.js\">` before `</body>`": [
+      {
+        "executionId": "66c04461-48ff-48e0-8d1f-e44f245410f4",
+        "chatSessionId": "sess_22bc186a-46a9-4bb8-bf84-7c9f41d44760",
+        "timestamp": 1797519927775
+      },
+      {
+        "executionId": "66c04461-48ff-48e0-8d1f-e44f245410f4",
+        "chatSessionId": "sess_22bc186a-46a9-4bb8-bf84-7c9f41d44760",
+        "timestamp": 1797519953185
+      }
+    ],
+    "1.2. Create `css/style.css` as an empty file inside a `css/` folder": [
+      {
+        "executionId": "9685e937-8cf4-42b2-98c8-8ae46038cce8",
+        "chatSessionId": "sess_5e1b01eb-ec11-4861-8665-ae436b62f14b",
+        "timestamp": 1797519986874
+      },
+      {
+        "executionId": "9685e937-8cf4-42b2-98c8-8ae46038cce8",
+        "chatSessionId": "sess_5e1b01eb-ec11-4861-8665-ae436b62f14b",
+        "timestamp": 1797520002944
+      }
+    ],
+    "1.3. Create `js/app.js` as an empty file inside a `js/` folder": [
+      {
+        "executionId": "8455f4fd-9765-46d9-a3d1-3c4987aa173a",
+        "chatSessionId": "sess_cb1af28c-2e16-49b6-831e-7e6ad4cf70d7",
+        "timestamp": 1797520022485
+      },
+      {
+        "executionId": "8455f4fd-9765-46d9-a3d1-3c4987aa173a",
+        "chatSessionId": "sess_cb1af28c-2e16-49b6-831e-7e6ad4cf70d7",
+        "timestamp": 1797520038856
+      }
+    ],
+    "1. Set up project file structure": [
+      {
+        "executionId": "8455f4fd-9765-46d9-a3d1-3c4987aa173a",
+        "chatSessionId": "sess_cb1af28c-2e16-49b6-831e-7e6ad4cf70d7",
+        "timestamp": 1797520038985
+      }
+    ],
+    "2.1. Add the fixed `<header>` with a theme-toggle button (`id=\"theme-toggle\"`) and the app title": [
+      {
+        "executionId": "1de5b16e-01bf-44f9-9057-2526128a19b3",
+        "chatSessionId": "sess_f1b6a615-e609-447f-b1cd-24e865aa8de6",
+        "timestamp": 1797520067152
+      },
+      {
+        "executionId": "1de5b16e-01bf-44f9-9057-2526128a19b3",
+        "chatSessionId": "sess_f1b6a615-e609-447f-b1cd-24e865aa8de6",
+        "timestamp": 1797520101213
+      }
+    ],
+    "2.2. Add the Greeting Section: `#clock`, `#date`, `#greeting-text`, `#greeting-name` span, edit-icon button, save button": [
+      {
+        "executionId": "a9d5556f-acdc-49c0-bc1b-e1f4302d71ae",
+        "chatSessionId": "sess_38e53a53-bded-4a9f-af0e-35c873a6f0e7",
+        "timestamp": 1797520124124
+      },
+      {
+        "executionId": "a9d5556f-acdc-49c0-bc1b-e1f4302d71ae",
+        "chatSessionId": "sess_38e53a53-bded-4a9f-af0e-35c873a6f0e7",
+        "timestamp": 1797520157709
+      }
+    ],
+    "2.3. Add the Focus Timer section: `#timer-display`, Start/Stop/Reset buttons, duration `<input>`, save-duration button, `#timer-error-msg`, `#timer-complete-msg`": [
+      {
+        "executionId": "5dec8fec-2e43-4108-af6a-ff150d5aa1bc",
+        "chatSessionId": "sess_5f7ee010-44e6-4b8c-a510-932bbdfafcac",
+        "timestamp": 1797520184324
+      },
+      {
+        "executionId": "5dec8fec-2e43-4108-af6a-ff150d5aa1bc",
+        "chatSessionId": "sess_5f7ee010-44e6-4b8c-a510-932bbdfafcac",
+        "timestamp": 1797520236098
+      }
+    ],
+    "2.4. Add the To-Do List section: add-task `<input>`, add button, inline error element, empty `<ul id=\"todo-list\">`": [
+      {
+        "executionId": "477087aa-c657-400f-9885-706473166ea9",
+        "chatSessionId": "sess_9641fb37-bbca-44ea-b077-34486238a8dc",
+        "timestamp": 1797520260549
+      },
+      {
+        "executionId": "477087aa-c657-400f-9885-706473166ea9",
+        "chatSessionId": "sess_9641fb37-bbca-44ea-b077-34486238a8dc",
+        "timestamp": 1797520291552
+      }
+    ],
+    "2.5. Add the Quick Links section: label `<input>`, URL `<input>`, add button, inline error element, empty `<div id=\"links-container\">`": [
+      {
+        "executionId": "942597b5-141a-4bfb-9653-85ae257da99f",
+        "chatSessionId": "sess_32321e07-97dc-4099-a3d8-9c9ad54af35a",
+        "timestamp": 1797520315354
+      },
+      {
+        "executionId": "942597b5-141a-4bfb-9653-85ae257da99f",
+        "chatSessionId": "sess_32321e07-97dc-4099-a3d8-9c9ad54af35a",
+        "timestamp": 1797520340449
+      }
+    ],
+    "2. Build the HTML skeleton": [
+      {
+        "executionId": "942597b5-141a-4bfb-9653-85ae257da99f",
+        "chatSessionId": "sess_32321e07-97dc-4099-a3d8-9c9ad54af35a",
+        "timestamp": 1797520340556
+      }
+    ],
+    "3.1. Define all eight CSS custom properties on `:root` for the light theme (`--bg-primary`, `--bg-secondary`, `--text-primary`, `--text-secondary`, `--accent`, `--border`, `--danger`, `--shadow`)": [
+      {
+        "executionId": "83547b5c-5fc5-4903-b9e0-93b4932803d6",
+        "chatSessionId": "sess_c0cc4001-510d-40f6-bccd-467f594e353f",
+        "timestamp": 1797520361887
+      },
+      {
+        "executionId": "83547b5c-5fc5-4903-b9e0-93b4932803d6",
+        "chatSessionId": "sess_c0cc4001-510d-40f6-bccd-467f594e353f",
+        "timestamp": 1797520380499
+      }
+    ],
+    "3.2. Add the `[data-theme=\"dark\"]` override block with dark-palette values for all eight tokens": [
+      {
+        "executionId": "dd33ade9-4a2a-49a3-a005-0af37d960df5",
+        "chatSessionId": "sess_88021810-2fc8-4478-a617-e5a4e39f14f4",
+        "timestamp": 1797520402739
+      },
+      {
+        "executionId": "dd33ade9-4a2a-49a3-a005-0af37d960df5",
+        "chatSessionId": "sess_88021810-2fc8-4478-a617-e5a4e39f14f4",
+        "timestamp": 1797520421752
+      }
+    ],
+    "3.3. Apply `background`, `color`, `font-family`, and `transition` to `body` using the custom properties": [
+      {
+        "executionId": "f9b3dff5-a6e7-44e8-a790-21adb1d53652",
+        "chatSessionId": "sess_481b2855-ca00-48fa-b17e-fa5be12439af",
+        "timestamp": 1797520444944
+      },
+      {
+        "executionId": "f9b3dff5-a6e7-44e8-a790-21adb1d53652",
+        "chatSessionId": "sess_481b2855-ca00-48fa-b17e-fa5be12439af",
+        "timestamp": 1797520463456
+      }
+    ],
+    "3.4. Style the fixed header, theme-toggle button, and responsive CSS grid layout (side-by-side on ≥ 768 px, stacked below)": [
+      {
+        "executionId": "a31559ff-09d4-4573-b4d7-fccc575a5fbc",
+        "chatSessionId": "sess_a2cc050f-40ef-4709-9db1-447709e5e166",
+        "timestamp": 1797520488787
+      },
+      {
+        "executionId": "a31559ff-09d4-4573-b4d7-fccc575a5fbc",
+        "chatSessionId": "sess_a2cc050f-40ef-4709-9db1-447709e5e166",
+        "timestamp": 1797520525745
+      }
+    ],
+    "3.5. Style the Greeting Section: large clock font, subdued date, prominent greeting line, editable-name inline input": [
+      {
+        "executionId": "2e887125-9e08-44eb-919b-f92527ee6faf",
+        "chatSessionId": "sess_18e24038-8dc4-4917-a29d-db8671264309",
+        "timestamp": 1797520548927
+      },
+      {
+        "executionId": "2e887125-9e08-44eb-919b-f92527ee6faf",
+        "chatSessionId": "sess_18e24038-8dc4-4917-a29d-db8671264309",
+        "timestamp": 1797520587861
+      }
+    ],
+    "3.6. Style the Focus Timer: large `#timer-display`, grouped control buttons, duration input row, `.hidden` utility class for error/complete messages": [
+      {
+        "executionId": "3ee664d1-ae3e-402e-b136-ff054adfebae",
+        "chatSessionId": "sess_864dacfb-21c3-4f64-8e07-31a2cd7845d1",
+        "timestamp": 1797520611973
+      },
+      {
+        "executionId": "3ee664d1-ae3e-402e-b136-ff054adfebae",
+        "chatSessionId": "sess_864dacfb-21c3-4f64-8e07-31a2cd7845d1",
+        "timestamp": 1797520655203
+      }
+    ],
+    "3.7. Style the To-Do List: `<ul>` reset, flex `<li>` rows, `.done` strikethrough class, edit/delete icon buttons": [
+      {
+        "executionId": "7a42c426-b059-423f-bf7b-747029fa65ea",
+        "chatSessionId": "sess_7fd6f08f-8168-4afa-8f37-5e52b8c95692",
+        "timestamp": 1797520681869
+      },
+      {
+        "executionId": "7a42c426-b059-423f-bf7b-747029fa65ea",
+        "chatSessionId": "sess_7fd6f08f-8168-4afa-8f37-5e52b8c95692",
+        "timestamp": 1797520718383
+      }
+    ],
+    "3.8. Style the Quick Links: wrapping flex container for link buttons, delete icon per button, add-form row": [
+      {
+        "executionId": "48930e2a-7535-46e0-9340-ab05a2aa939b",
+        "chatSessionId": "sess_0b24bb6d-2d93-46dd-b821-ec9c8b3e7f7e",
+        "timestamp": 1797520754991
+      },
+      {
+        "executionId": "48930e2a-7535-46e0-9340-ab05a2aa939b",
+        "chatSessionId": "sess_0b24bb6d-2d93-46dd-b821-ec9c8b3e7f7e",
+        "timestamp": 1797520799775
+      }
+    ],
+    "3. Implement CSS foundation and theming": [
+      {
+        "executionId": "48930e2a-7535-46e0-9340-ab05a2aa939b",
+        "chatSessionId": "sess_0b24bb6d-2d93-46dd-b821-ec9c8b3e7f7e",
+        "timestamp": 1797520799883
+      }
+    ],
+    "4.1. Implement `ThemeModule.init()`: read `DASHBOARD_THEME` from localStorage (default `'light'`), set `document.body.dataset.theme`, update toggle button label/icon, wire click event": [
+      {
+        "executionId": "ce81ef10-151f-4294-88cc-6d4565751b0b",
+        "chatSessionId": "sess_d68c8cd7-a5a6-4faa-b8be-39ba1d047ffa",
+        "timestamp": 1797520843622
+      },
+      {
+        "executionId": "ce81ef10-151f-4294-88cc-6d4565751b0b",
+        "chatSessionId": "sess_d68c8cd7-a5a6-4faa-b8be-39ba1d047ffa",
+        "timestamp": 1797520887683
+      }
+    ],
+    "4.2. Implement `ThemeModule.toggle()`: flip `dataset.theme`, write to localStorage, update button label/icon": [
+      {
+        "executionId": "90d3483b-bd04-4db6-81d0-a84df0d7a9b6",
+        "chatSessionId": "sess_f4b9116a-aa7f-49cd-9d85-fccbb07d5bd5",
+        "timestamp": 1797520911708
+      },
+      {
+        "executionId": "90d3483b-bd04-4db6-81d0-a84df0d7a9b6",
+        "chatSessionId": "sess_f4b9116a-aa7f-49cd-9d85-fccbb07d5bd5",
+        "timestamp": 1797520933215
+      }
+    ],
+    "4. Implement `ThemeModule`": [
+      {
+        "executionId": "90d3483b-bd04-4db6-81d0-a84df0d7a9b6",
+        "chatSessionId": "sess_f4b9116a-aa7f-49cd-9d85-fccbb07d5bd5",
+        "timestamp": 1797520933319
+      }
+    ],
+    "5.1. Implement `ClockModule.tick()`: format `HH:MM:SS` → `#clock`, format full date string → `#date`, call `GreetingModule.updateGreeting(hour)`": [
+      {
+        "executionId": "6747c6d4-5187-4687-aa9e-6cab3d60f669",
+        "chatSessionId": "sess_61e9bf1c-a5c5-4247-91b8-669c5f179f99",
+        "timestamp": 1797520967555
+      },
+      {
+        "executionId": "6747c6d4-5187-4687-aa9e-6cab3d60f669",
+        "chatSessionId": "sess_61e9bf1c-a5c5-4247-91b8-669c5f179f99",
+        "timestamp": 1797521002967
+      }
+    ],
+    "5.2. Implement `ClockModule.init()`: call `tick()` immediately, then start `setInterval(tick, 1000)`": [
+      {
+        "executionId": "2ffaf64c-25f9-4684-b279-6e738a44a988",
+        "chatSessionId": "sess_d0a52a12-9270-43bd-aac8-1e10fa862eae",
+        "timestamp": 1797521025210
+      },
+      {
+        "executionId": "2ffaf64c-25f9-4684-b279-6e738a44a988",
+        "chatSessionId": "sess_d0a52a12-9270-43bd-aac8-1e10fa862eae",
+        "timestamp": 1797521041365
+      }
+    ],
+    "5. Implement `ClockModule`": [
+      {
+        "executionId": "2ffaf64c-25f9-4684-b279-6e738a44a988",
+        "chatSessionId": "sess_d0a52a12-9270-43bd-aac8-1e10fa862eae",
+        "timestamp": 1797521041477
+      }
+    ],
+    "6.1. Implement `GreetingModule.updateGreeting(hour)`: map ranges 05–11 / 12–17 / 18–20 / 21–04 to greeting strings and write to `#greeting-text` with the saved name appended": [
+      {
+        "executionId": "d9ac4932-40eb-4085-8795-462530e6903a",
+        "chatSessionId": "sess_40b3d0a9-df9d-4528-a10d-6316150420ed",
+        "timestamp": 1797521074629
+      },
+      {
+        "executionId": "d9ac4932-40eb-4085-8795-462530e6903a",
+        "chatSessionId": "sess_40b3d0a9-df9d-4528-a10d-6316150420ed",
+        "timestamp": 1797521128981
+      }
+    ],
+    "6.2. Implement `GreetingModule.init()`: read `DASHBOARD_NAME` (default `'Friend'`), render into `#greeting-name`, wire edit-icon and save-button events": [
+      {
+        "executionId": "7db1ff9c-831f-4b40-802e-d562bf47dbb1",
+        "chatSessionId": "sess_db744193-1abe-44cf-91a4-68f9913ccd64",
+        "timestamp": 1797521152857
+      },
+      {
+        "executionId": "7db1ff9c-831f-4b40-802e-d562bf47dbb1",
+        "chatSessionId": "sess_db744193-1abe-44cf-91a4-68f9913ccd64",
+        "timestamp": 1797521211136
+      }
+    ],
+    "6.3. Implement `GreetingModule.startEdit()`: replace `#greeting-name` span with a pre-filled `<input>` and focus it": [
+      {
+        "executionId": "f50b7396-f565-413c-9e75-4f7837c173f1",
+        "chatSessionId": "sess_821a1cfa-c214-43fa-82bc-e97f6826d2bd",
+        "timestamp": 1797521241966
+      },
+      {
+        "executionId": "f50b7396-f565-413c-9e75-4f7837c173f1",
+        "chatSessionId": "sess_821a1cfa-c214-43fa-82bc-e97f6826d2bd",
+        "timestamp": 1797521275035
+      }
+    ],
+    "6.4. Implement `GreetingModule.saveName()`: trim input; if non-empty write to localStorage and restore span; if empty restore span with original name": [
+      {
+        "executionId": "28f2a921-203b-473f-94e2-ed45d60b9c3c",
+        "chatSessionId": "sess_a1755280-5671-4f1d-b1a3-840fc35c9810",
+        "timestamp": 1797521301939
+      },
+      {
+        "executionId": "28f2a921-203b-473f-94e2-ed45d60b9c3c",
+        "chatSessionId": "sess_a1755280-5671-4f1d-b1a3-840fc35c9810",
+        "timestamp": 1797521357732
+      }
+    ],
+    "6. Implement `GreetingModule`": [
+      {
+        "executionId": "28f2a921-203b-473f-94e2-ed45d60b9c3c",
+        "chatSessionId": "sess_a1755280-5671-4f1d-b1a3-840fc35c9810",
+        "timestamp": 1797521357935
+      }
+    ],
+    "7.1. Implement `TimerModule.init()`: read `DASHBOARD_POMODORO` (default `25`), set `totalSeconds = savedMinutes * 60`, render `MM:SS` in `#timer-display`, wire all buttons": [
+      {
+        "executionId": "c4d668f3-b777-40fb-9ed3-2639daaa1616",
+        "chatSessionId": "sess_d4d1e60e-72b8-4ea3-a7c6-e710a8bc5ce3",
+        "timestamp": 1797521383083
+      },
+      {
+        "executionId": "c4d668f3-b777-40fb-9ed3-2639daaa1616",
+        "chatSessionId": "sess_d4d1e60e-72b8-4ea3-a7c6-e710a8bc5ce3",
+        "timestamp": 1797521448072
+      }
+    ],
+    "7.2. Implement `TimerModule.start()`: guard if already running; set `intervalId = setInterval(tick, 1000)`": [
+      {
+        "executionId": "be4a602a-f2b5-40fb-876a-43d117f9f983",
+        "chatSessionId": "sess_bd211c55-a115-4feb-8165-007d14c34d6a",
+        "timestamp": 1797521472298
+      },
+      {
+        "executionId": "be4a602a-f2b5-40fb-876a-43d117f9f983",
+        "chatSessionId": "sess_bd211c55-a115-4feb-8165-007d14c34d6a",
+        "timestamp": 1797521482781
+      }
+    ],
+    "7.3. Implement `TimerModule.stop()`: `clearInterval(intervalId)`; set `intervalId = null`": [
+      {
+        "executionId": "7ad96996-16f0-4c99-a998-e4b36d9b8e19",
+        "chatSessionId": "sess_a8afbbd4-0452-4a56-9057-5b154eb73b22",
+        "timestamp": 1797521504865
+      },
+      {
+        "executionId": "7ad96996-16f0-4c99-a998-e4b36d9b8e19",
+        "chatSessionId": "sess_a8afbbd4-0452-4a56-9057-5b154eb73b22",
+        "timestamp": 1797521517368
+      }
+    ],
+    "7.4. Implement `TimerModule.reset()`: call `stop()`, restore `totalSeconds = savedMinutes * 60`, re-render display": [
+      {
+        "executionId": "5b15c87f-31d6-4609-b5a8-8594db9a9765",
+        "chatSessionId": "sess_05756615-7794-4dc5-b6e6-768a33143e98",
+        "timestamp": 1797521545967
+      },
+      {
+        "executionId": "5b15c87f-31d6-4609-b5a8-8594db9a9765",
+        "chatSessionId": "sess_05756615-7794-4dc5-b6e6-768a33143e98",
+        "timestamp": 1797521558545
+      }
+    ],
+    "7.5. Implement `TimerModule.tick()`: decrement `totalSeconds`, re-render; when `totalSeconds === 0` call `stop()` then `notifyComplete()`": [
+      {
+        "executionId": "49b42269-c39e-4eec-b29e-df86e73b49f4",
+        "chatSessionId": "sess_e4942371-2223-4816-8e96-e693c10d3b9b",
+        "timestamp": 1797521609333
+      },
+      {
+        "executionId": "49b42269-c39e-4eec-b29e-df86e73b49f4",
+        "chatSessionId": "sess_e4942371-2223-4816-8e96-e693c10d3b9b",
+        "timestamp": 1797521621845
+      }
+    ],
+    "7.6. Implement `TimerModule.notifyComplete()`: remove `.hidden` from `#timer-complete-msg`; set 5 000 ms timeout to re-add `.hidden`": [
+      {
+        "executionId": "7c1abffb-0e67-408d-9875-c19c578891b6",
+        "chatSessionId": "sess_e0e7d75d-7255-49dd-a34e-d39f90f25216",
+        "timestamp": 1797521645518
+      },
+      {
+        "executionId": "7c1abffb-0e67-408d-9875-c19c578891b6",
+        "chatSessionId": "sess_e0e7d75d-7255-49dd-a34e-d39f90f25216",
+        "timestamp": 1797521657176
+      }
+    ],
+    "7.7. Implement `TimerModule.saveDuration(value)`: parse as integer; if `<= 0` or `NaN` show `#timer-error-msg` and return; otherwise update `savedMinutes`, write to localStorage, call `reset()`": [
+      {
+        "executionId": "3e6820d5-0961-4adf-9539-a22531efb3dd",
+        "chatSessionId": "sess_e7e7184b-367d-4a93-9855-f1dcdc5d7349",
+        "timestamp": 1797521685978
+      },
+      {
+        "executionId": "3e6820d5-0961-4adf-9539-a22531efb3dd",
+        "chatSessionId": "sess_e7e7184b-367d-4a93-9855-f1dcdc5d7349",
+        "timestamp": 1797521698725
+      }
+    ],
+    "7. Implement `TimerModule`": [
+      {
+        "executionId": "3e6820d5-0961-4adf-9539-a22531efb3dd",
+        "chatSessionId": "sess_e7e7184b-367d-4a93-9855-f1dcdc5d7349",
+        "timestamp": 1797521698855
+      }
+    ],
+    "8.1. Implement `TodoModule.init()`: read `DASHBOARD_TODOS` (default `[]`), call `renderAll()`, wire add-form submit": [
+      {
+        "executionId": "a676f436-0ac1-4f1b-b4e1-6f84d701e718",
+        "chatSessionId": "sess_1e32e67e-746b-480e-bbb4-be7e6b224137",
+        "timestamp": 1797521732671
+      },
+      {
+        "executionId": "a676f436-0ac1-4f1b-b4e1-6f84d701e718",
+        "chatSessionId": "sess_1e32e67e-746b-480e-bbb4-be7e6b224137",
+        "timestamp": 1797521773755
+      }
+    ],
+    "8.2. Implement `TodoModule.addTask(text)`: trim; if empty show inline error and return; push `{ id, text, done: false }`; save; `renderAll()`": [
+      {
+        "executionId": "d253a11a-27d3-4b27-8bec-6d4d63c78e85",
+        "chatSessionId": "sess_f7f0fa8f-624a-4e0b-a4fb-e16a0c023eae",
+        "timestamp": 1797521802620
+      },
+      {
+        "executionId": "d253a11a-27d3-4b27-8bec-6d4d63c78e85",
+        "chatSessionId": "sess_f7f0fa8f-624a-4e0b-a4fb-e16a0c023eae",
+        "timestamp": 1797521822628
+      }
+    ],
+    "8.5. Implement `TodoModule.toggleDone(id)`: flip `done`; save; `renderAll()`": [
+      {
+        "executionId": "f3850414-6707-4a1b-ac20-86e094d58a2b",
+        "chatSessionId": "sess_3c47fd1e-abf0-4c2e-895a-519813565209",
+        "timestamp": 1797523466556
+      },
+      {
+        "executionId": "f3850414-6707-4a1b-ac20-86e094d58a2b",
+        "chatSessionId": "sess_3c47fd1e-abf0-4c2e-895a-519813565209",
+        "timestamp": 1797523541586
+      }
+    ],
+    "8.6. Implement `TodoModule.startEdit(id)`: replace task `<span>` with pre-filled `<input>`; wire `keydown Enter` and `blur` to `confirmEdit(id, value)`": [
+      {
+        "executionId": "5ec2f667-5820-46b6-8bdc-b21ad5251a3e",
+        "chatSessionId": "sess_f7f476fb-e6e8-4665-82be-7f719b3877da",
+        "timestamp": 1797523573619
+      },
+      {
+        "executionId": "5ec2f667-5820-46b6-8bdc-b21ad5251a3e",
+        "chatSessionId": "sess_f7f476fb-e6e8-4665-82be-7f719b3877da",
+        "timestamp": 1797523630097
+      }
+    ],
+    "8.7. Implement `TodoModule.confirmEdit(id, newText)`: trim; if empty restore original span; otherwise update task text; save; `renderAll()`": [
+      {
+        "executionId": "0677b793-d01d-4b42-9b31-170d9b5477e2",
+        "chatSessionId": "sess_9cb74042-8600-478b-a054-990c4d0b0dde",
+        "timestamp": 1797523677274
+      },
+      {
+        "executionId": "0677b793-d01d-4b42-9b31-170d9b5477e2",
+        "chatSessionId": "sess_9cb74042-8600-478b-a054-990c4d0b0dde",
+        "timestamp": 1797523699854
+      }
+    ],
+    "8.8. Implement `TodoModule.deleteTask(id)`: filter out task by id; save; `renderAll()`": [
+      {
+        "executionId": "16fc5f05-34bf-410d-9026-db9533b27529",
+        "chatSessionId": "sess_d9215db1-abb7-4095-9593-4e13eea44198",
+        "timestamp": 1797523744982
+      },
+      {
+        "executionId": "16fc5f05-34bf-410d-9026-db9533b27529",
+        "chatSessionId": "sess_d9215db1-abb7-4095-9593-4e13eea44198",
+        "timestamp": 1797523768471
+      }
+    ],
+    "8.3. Implement `TodoModule.renderAll()`: clear `#todo-list`; call `renderItem(task)` for each task": [
+      {
+        "executionId": "afce486e-a373-4b7c-98a1-55dea8341c18",
+        "chatSessionId": "sess_f8245a16-351f-4e0a-be57-aa9aed38d07a",
+        "timestamp": 1797523804132
+      },
+      {
+        "executionId": "890ee72c-3f18-4055-9091-3db7b8035753",
+        "chatSessionId": "sess_16f0744c-6ec7-43ef-8ea4-6534ce3a8d57",
+        "timestamp": 1797548787251
+      },
+      {
+        "executionId": "890ee72c-3f18-4055-9091-3db7b8035753",
+        "chatSessionId": "sess_16f0744c-6ec7-43ef-8ea4-6534ce3a8d57",
+        "timestamp": 1797549073823
+      },
+      {
+        "executionId": "f64f7412-48e9-43b7-842a-f7b700b1ae55",
+        "chatSessionId": "sess_e1a2c234-71d1-4516-8599-8d4848572bb2",
+        "timestamp": 1797550070032
+      },
+      {
+        "executionId": "f64f7412-48e9-43b7-842a-f7b700b1ae55",
+        "chatSessionId": "sess_e1a2c234-71d1-4516-8599-8d4848572bb2",
+        "timestamp": 1797550080875
+      }
+    ],
+    "9.1. Implement `QuickLinksModule.init()`: read `DASHBOARD_LINKS` (default `[]`); call `renderAll()`; wire add-form submit": [
+      {
+        "executionId": "6af94835-9b94-495c-bece-dea75e21462f",
+        "chatSessionId": "sess_9425a048-6018-4660-8c9e-7910e9d759e7",
+        "timestamp": 1797549703222
+      },
+      {
+        "executionId": "6af94835-9b94-495c-bece-dea75e21462f",
+        "chatSessionId": "sess_9425a048-6018-4660-8c9e-7910e9d759e7",
+        "timestamp": 1797549749052
+      }
+    ],
+    "9.2. Implement `QuickLinksModule.addLink(label, url)`: trim both; if either empty show `#links-error-msg` and return; push `{ id, label, url }`; save; `renderAll()`": [
+      {
+        "executionId": "e975ede6-3400-47e6-9427-514cdbe28ed4",
+        "chatSessionId": "sess_fee427b7-3447-4806-9c79-a5f4144cb5c6",
+        "timestamp": 1797549770474
+      },
+      {
+        "executionId": "e975ede6-3400-47e6-9427-514cdbe28ed4",
+        "chatSessionId": "sess_fee427b7-3447-4806-9c79-a5f4144cb5c6",
+        "timestamp": 1797549786812
+      }
+    ],
+    "9.3. Implement `QuickLinksModule.renderAll()`: clear `#links-container`; call `renderLink(link)` for each link": [
+      {
+        "executionId": "0777fa72-e99f-4599-9e5a-6a0476ff463d",
+        "chatSessionId": "sess_93efb964-c87d-436b-91ec-a84784ce56bb",
+        "timestamp": 1797549834032
+      },
+      {
+        "executionId": "0777fa72-e99f-4599-9e5a-6a0476ff463d",
+        "chatSessionId": "sess_93efb964-c87d-436b-91ec-a84784ce56bb",
+        "timestamp": 1797549844004
+      }
+    ],
+    "9.4. Implement `QuickLinksModule.renderLink(link)`: create wrapper `<div>` with `<a href target=\"_blank\">` and a Delete button; wire Delete to `deleteLink(id)`": [
+      {
+        "executionId": "1b690ac8-30c8-4cee-a69e-c96e70347c7b",
+        "chatSessionId": "sess_e57400dd-9e1b-4e70-bafc-936b6583e1ca",
+        "timestamp": 1797549865225
+      },
+      {
+        "executionId": "1b690ac8-30c8-4cee-a69e-c96e70347c7b",
+        "chatSessionId": "sess_e57400dd-9e1b-4e70-bafc-936b6583e1ca",
+        "timestamp": 1797549879590
+      }
+    ],
+    "9.5. Implement `QuickLinksModule.deleteLink(id)`: filter out link by id; save; `renderAll()`": [
+      {
+        "executionId": "6d4bf928-c86b-4fcd-8dad-f000dec257af",
+        "chatSessionId": "sess_a7f38238-bdbd-4779-925b-3231d6775a23",
+        "timestamp": 1797549900275
+      },
+      {
+        "executionId": "6d4bf928-c86b-4fcd-8dad-f000dec257af",
+        "chatSessionId": "sess_a7f38238-bdbd-4779-925b-3231d6775a23",
+        "timestamp": 1797549911760
+      }
+    ],
+    "9. Implement `QuickLinksModule`": [
+      {
+        "executionId": "6d4bf928-c86b-4fcd-8dad-f000dec257af",
+        "chatSessionId": "sess_a7f38238-bdbd-4779-925b-3231d6775a23",
+        "timestamp": 1797549912161
+      }
+    ],
+    "10.1. Implement shared `Storage.save(key, value)` and `Storage.load(key, fallback)` with `try/catch` around `JSON.parse` and `localStorage` calls": [
+      {
+        "executionId": "eba916c9-9e22-4a24-8ca3-1d07fff7e532",
+        "chatSessionId": "sess_424cac72-c2ce-478b-bd3f-8a0c06a0a686",
+        "timestamp": 1797549932525
+      },
+      {
+        "executionId": "eba916c9-9e22-4a24-8ca3-1d07fff7e532",
+        "chatSessionId": "sess_424cac72-c2ce-478b-bd3f-8a0c06a0a686",
+        "timestamp": 1797549945186
+      }
+    ],
+    "10.2. Implement `App.init()` on `DOMContentLoaded`: call `ThemeModule.init()` first, then `ClockModule.init()`, `GreetingModule.init()`, `TimerModule.init()`, `TodoModule.init()`, `QuickLinksModule.init()`": [
+      {
+        "executionId": "c42df074-14e5-42ec-9ff7-3de69d81d165",
+        "chatSessionId": "sess_46b13895-aab4-4cd8-b899-6261444c2ced",
+        "timestamp": 1797549965134
+      },
+      {
+        "executionId": "c42df074-14e5-42ec-9ff7-3de69d81d165",
+        "chatSessionId": "sess_46b13895-aab4-4cd8-b899-6261444c2ced",
+        "timestamp": 1797549983121
+      }
+    ],
+    "10. Wire `App.init()` and add localStorage helpers": [
+      {
+        "executionId": "c42df074-14e5-42ec-9ff7-3de69d81d165",
+        "chatSessionId": "sess_46b13895-aab4-4cd8-b899-6261444c2ced",
+        "timestamp": 1797549983298
+      }
+    ],
+    "8. Implement `TodoModule`": [
+      {
+        "executionId": "f64f7412-48e9-43b7-842a-f7b700b1ae55",
+        "chatSessionId": "sess_e1a2c234-71d1-4516-8599-8d4848572bb2",
+        "timestamp": 1797550081208
+      }
+    ],
+    "8.4. Implement `TodoModule.renderItem(task)`: build `<li>` with checkbox, `<span class=\"task-text\">`, Edit button, Delete button; apply `.done` when `task.done`; wire all events": [
+      {
+        "executionId": "1e69f9e9-b029-470a-96a4-246621675cc6",
+        "chatSessionId": "sess_d238b46c-8e93-4ec1-9e88-6d0a12f4cc08",
+        "timestamp": 1797550119850
+      },
+      {
+        "executionId": "1e69f9e9-b029-470a-96a4-246621675cc6",
+        "chatSessionId": "sess_d238b46c-8e93-4ec1-9e88-6d0a12f4cc08",
+        "timestamp": 1797550162045
+      }
+    ],
+    "11.1. Open `index.html` directly in Chrome; verify all six features work end-to-end and localStorage persists across reloads": [
+      {
+        "executionId": "ffbcf19c-0c7b-4eda-ac59-7876c797b796",
+        "chatSessionId": "sess_ac8ddbdf-a57f-49d4-924b-9dcef538ea80",
+        "timestamp": 1797550199410
+      },
+      {
+        "executionId": "ffbcf19c-0c7b-4eda-ac59-7876c797b796",
+        "chatSessionId": "sess_ac8ddbdf-a57f-49d4-924b-9dcef538ea80",
+        "timestamp": 1797550962502
+      }
+    ],
+    "11.3. Verify theme toggle applies instantly with no flash of unstyled content on reload": [
+      {
+        "executionId": "646913b3-e9e3-4ce3-9429-534e57f6244b",
+        "chatSessionId": "sess_5174ce00-ca2e-4def-88e1-2eb0c0c9a583",
+        "timestamp": 1797551010267
+      },
+      {
+        "executionId": "646913b3-e9e3-4ce3-9429-534e57f6244b",
+        "chatSessionId": "sess_5174ce00-ca2e-4def-88e1-2eb0c0c9a583",
+        "timestamp": 1797551044043
+      }
+    ],
+    "11.4. Verify all inline error messages appear for: empty task, empty edit confirmation, non-positive timer duration, empty Quick Link fields": [
+      {
+        "executionId": "523f10f0-646b-406a-a3e9-ef35515d04ad",
+        "chatSessionId": "sess_a316b1d2-0179-4fbd-b3c1-9484f3cb9906",
+        "timestamp": 1797551074545
+      },
+      {
+        "executionId": "523f10f0-646b-406a-a3e9-ef35515d04ad",
+        "chatSessionId": "sess_a316b1d2-0179-4fbd-b3c1-9484f3cb9906",
+        "timestamp": 1797551096500
+      }
+    ],
+    "11.2. Repeat in Firefox and Edge; confirm layout, timer, theme toggle, and localStorage behave identically": [
+      {
+        "executionId": "05759340-77b1-4c70-8433-d62f741d5a20",
+        "chatSessionId": "sess_a0cf090b-6a33-45b6-a5bf-e4e5bb7ef9c1",
+        "timestamp": 1797551176753
+      }
+    ],
+    "11. Manual cross-browser verification": [
+      {
+        "executionId": "05759340-77b1-4c70-8433-d62f741d5a20",
+        "chatSessionId": "sess_a0cf090b-6a33-45b6-a5bf-e4e5bb7ef9c1",
+        "timestamp": 1797551177069
+      }
+    ]
+  }
+}

@@ -1,0 +1,546 @@
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f5f5f5;
+  --text-primary: #1a1a1a;
+  --text-secondary: #555555;
+  --accent: #4f46e5;
+  --border: #e0e0e0;
+  --danger: #ef4444;
+  --shadow: rgba(0,0,0,0.08);
+}
+
+[data-theme="dark"] {
+  --bg-primary: #1e1e2e;
+  --bg-secondary: #2a2a3d;
+  --text-primary: #cdd6f4;
+  --text-secondary: #a6adc8;
+  --accent: #89b4fa;
+  --border: #3d3d5c;
+  --danger: #f38ba8;
+  --shadow: rgba(0,0,0,0.4);
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* ── Fixed Header ──────────────────────────────────────────── */
+
+#main-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  background: var(--bg-secondary);
+  box-shadow: 0 2px 8px var(--shadow);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.5rem;
+  box-sizing: border-box;
+}
+
+.app-title {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+/* ── Theme-Toggle Button ───────────────────────────────────── */
+
+#theme-toggle {
+  background: var(--accent);
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  padding: 0.4rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+}
+
+#theme-toggle:hover {
+  opacity: 0.85;
+}
+
+#theme-toggle:active {
+  transform: scale(0.96);
+}
+
+/* ── Main Content Grid ─────────────────────────────────────── */
+
+#dashboard {
+  padding-top: 4.5rem; /* clearance for the fixed header */
+  padding-bottom: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+/* On wide screens: greeting spans full width; timer and todo
+   sit side by side; links sit below spanning both columns. */
+@media (min-width: 768px) {
+  #dashboard {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  #greeting-section {
+    grid-column: 1 / -1; /* full width */
+  }
+
+  #links-section {
+    grid-column: 1 / -1; /* full width */
+  }
+}
+
+/* ── Section Cards ─────────────────────────────────────────── */
+
+#dashboard > section {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 8px var(--shadow);
+  padding: 1.25rem 1.5rem;
+  box-sizing: border-box;
+}
+
+/* ── Greeting Section ──────────────────────────────────────── */
+
+#clock {
+  font-size: 3.5rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-primary);
+  line-height: 1.1;
+}
+
+#date {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  margin-top: 0.25rem;
+  margin-bottom: 1rem;
+}
+
+#greeting-line {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+#greeting-text {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* Name span (display mode) */
+#greeting-name {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+/* Inline input that replaces the span during editing */
+#greeting-line input[type="text"] {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--accent);
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid var(--accent);
+  outline: none;
+  padding: 0 0.1em;
+  width: 8em;
+  caret-color: var(--accent);
+  transition: border-color 0.2s ease;
+}
+
+#greeting-line input[type="text"]:focus {
+  border-bottom-color: var(--text-primary);
+}
+
+/* Icon buttons (edit / save) */
+.icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  padding: 0 0.2rem;
+  line-height: 1;
+  opacity: 0.6;
+  transition: opacity 0.15s ease, transform 0.1s ease;
+}
+
+.icon-btn:hover {
+  opacity: 1;
+}
+
+.icon-btn:active {
+  transform: scale(0.9);
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* ── Focus Timer Section ───────────────────────────────────── */
+
+#timer-display {
+  font-size: 4.5rem;
+  font-family: 'Courier New', Courier, monospace;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  color: var(--accent);
+  text-align: center;
+  letter-spacing: 0.05em;
+  line-height: 1.1;
+  margin: 0.5rem 0 1rem;
+}
+
+#timer-controls {
+  display: flex;
+  gap: 0.6rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+#timer-controls button {
+  background: var(--accent);
+  color: #ffffff;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1.25rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+}
+
+#timer-controls button:hover {
+  opacity: 0.85;
+}
+
+#timer-controls button:active {
+  transform: scale(0.96);
+}
+
+#timer-duration-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 0.75rem;
+}
+
+#timer-duration-row label {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+#timer-duration-input {
+  width: 5rem;
+  padding: 0.4rem 0.6rem;
+  font-size: 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 0.4rem;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+#timer-duration-input:focus {
+  border-color: var(--accent);
+}
+
+#timer-save-duration-btn {
+  background: var(--accent);
+  color: #ffffff;
+  border: none;
+  border-radius: 0.4rem;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+}
+
+#timer-save-duration-btn:hover {
+  opacity: 0.85;
+}
+
+#timer-save-duration-btn:active {
+  transform: scale(0.96);
+}
+
+#timer-error-msg {
+  color: var(--danger);
+  font-size: 0.85rem;
+  margin-top: 0.4rem;
+}
+
+#timer-complete-msg {
+  color: var(--accent);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
+/* ── To-Do List Section ────────────────────────────────────── */
+
+/* Reset default <ul> chrome */
+#todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 0;
+}
+
+/* Each task row as a flex container */
+#todo-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 0.25rem;
+  border-bottom: 1px solid var(--border);
+}
+
+#todo-list li:last-child {
+  border-bottom: none;
+}
+
+/* Task text fills remaining space */
+#todo-list .task-text {
+  flex: 1;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  word-break: break-word;
+}
+
+/* Completed-task visual distinction (Requirement 8.2) */
+#todo-list li.done .task-text {
+  text-decoration: line-through;
+  color: var(--text-secondary);
+}
+
+/* Shared base for inline action buttons (edit / delete) */
+#todo-list .todo-edit-btn,
+#todo-list .todo-delete-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  padding: 0.2rem 0.3rem;
+  line-height: 1;
+  color: var(--text-secondary);
+  border-radius: 0.3rem;
+  transition: color 0.15s ease, background-color 0.15s ease, transform 0.1s ease;
+  flex-shrink: 0;
+}
+
+/* Edit button hover: accent colour */
+#todo-list .todo-edit-btn:hover {
+  color: var(--accent);
+  background-color: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+/* Delete button hover: danger colour */
+#todo-list .todo-delete-btn:hover {
+  color: var(--danger);
+  background-color: color-mix(in srgb, var(--danger) 12%, transparent);
+}
+
+#todo-list .todo-edit-btn:active,
+#todo-list .todo-delete-btn:active {
+  transform: scale(0.9);
+}
+
+/* ── To-Do Add Row ─────────────────────────────────────────── */
+
+#todo-add-row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+#todo-input {
+  flex: 1;
+  padding: 0.45rem 0.75rem;
+  font-size: 0.925rem;
+  border: 1px solid var(--border);
+  border-radius: 0.4rem;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+#todo-input:focus {
+  border-color: var(--accent);
+}
+
+#todo-add-btn {
+  background: var(--accent);
+  color: #ffffff;
+  border: none;
+  border-radius: 0.4rem;
+  padding: 0.45rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+  white-space: nowrap;
+}
+
+#todo-add-btn:hover {
+  opacity: 0.85;
+}
+
+#todo-add-btn:active {
+  transform: scale(0.96);
+}
+
+#todo-error-msg {
+  color: var(--danger);
+  font-size: 0.85rem;
+  margin-top: 0.4rem;
+}
+
+/* ── Quick Links Add-Form Row ──────────────────────────────── */
+
+#links-add-row {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+#links-label-input,
+#links-url-input {
+  padding: 0.45rem 0.75rem;
+  font-size: 0.925rem;
+  border: 1px solid var(--border);
+  border-radius: 0.4rem;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+#links-label-input {
+  width: 9rem;
+  flex-shrink: 0;
+}
+
+#links-url-input {
+  flex: 1;
+  min-width: 10rem;
+}
+
+#links-label-input:focus,
+#links-url-input:focus {
+  border-color: var(--accent);
+}
+
+#links-add-btn {
+  background: var(--accent);
+  color: #ffffff;
+  border: none;
+  border-radius: 0.4rem;
+  padding: 0.45rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+  white-space: nowrap;
+}
+
+#links-add-btn:hover {
+  opacity: 0.85;
+}
+
+#links-add-btn:active {
+  transform: scale(0.96);
+}
+
+#links-error-msg {
+  color: var(--danger);
+  font-size: 0.85rem;
+  margin-top: 0.4rem;
+}
+
+/* ── Quick Links Container ─────────────────────────────────── */
+
+#links-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 0.75rem;
+}
+
+/* Each link card: anchor + delete button side by side */
+#links-container .link-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px var(--shadow);
+  background: var(--bg-primary);
+}
+
+/* The clickable anchor styled as a pill button */
+#links-container .link-card a {
+  display: inline-block;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+  background: transparent;
+  transition: background-color 0.15s ease, color 0.15s ease;
+  white-space: nowrap;
+}
+
+#links-container .link-card a:hover {
+  background-color: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+/* Delete icon button inside each link card */
+#links-container .link-delete-btn {
+  background: transparent;
+  border: none;
+  border-left: 1px solid var(--border);
+  cursor: pointer;
+  font-size: 0.85rem;
+  padding: 0.4rem 0.5rem;
+  line-height: 1;
+  color: var(--text-secondary);
+  transition: color 0.15s ease, background-color 0.15s ease, transform 0.1s ease;
+  flex-shrink: 0;
+}
+
+#links-container .link-delete-btn:hover {
+  color: var(--danger);
+  background-color: color-mix(in srgb, var(--danger) 12%, transparent);
+}
+
+#links-container .link-delete-btn:active {
+  transform: scale(0.9);
+}
